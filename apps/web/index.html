@@ -304,8 +304,10 @@
       </section>
 
       <section class="faq wrap" aria-labelledby="faq-title">
-        <div class="section-heading"><span class="section-index">06 / COMMON QUESTIONS</span><h2 id="faq-title">Before you run it.</h2></div>
+        <div class="section-heading"><span class="section-index">06 / COMMON QUESTIONS</span><h2 id="faq-title">Questions about Android release checks.</h2></div>
         <div class="faq-list">
+          <details><summary>How can I compare two Android APKs or AABs?</summary><p>Use the last shipped build as the baseline and your release candidate as the comparison. Attest surfaces changes such as new permissions or SDKs. Try <a href="#try">the browser comparison</a> or follow the <a href="/guide.html#own-builds">local CLI guide</a>.</p></details>
+          <details><summary>Can Attest check Google Play Data safety answers?</summary><p>Give Attest your current declarations and the two builds. It can flag discrepancies for a person to review; it does not fill out your form or certify Google Play approval.</p></details>
           <details><summary>What is a “truth gap”?</summary><p>A mismatch between what the build shows and what the release materials say—or a claim without supporting evidence. Attest names the sources in conflict so a person can investigate.</p></details>
           <details><summary>Does Attest upload my builds?</summary><p>The CLI runs locally. Its core inspection and verification do not require uploading an artifact or source code to Attest.</p></details>
           <details><summary>Is Reviewer Twin automated?</summary><p>Recording is human-guided today. You follow the steps on an Android device over ADB; Attest records screenshots and compares the new run with an approved one.</p></details>
